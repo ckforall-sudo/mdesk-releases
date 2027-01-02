@@ -2,7 +2,7 @@
 
 *[English below](#mdesk-in-english)*
 
-Aidez un proche à distance, ou faites-vous aider. Gratuit, pour Mac ; Windows viendra ensuite.
+Aidez un proche à distance, ou faites-vous aider. Gratuit, pour Mac et PC.
 
 Ce dépôt ne contient que les versions à télécharger.
 
@@ -37,7 +37,7 @@ Dans MDesk : « Aider quelqu'un », puis « Installer mon serveur ». Rien n'est
 | Ordinateur | Fichier |
 |---|---|
 | Mac, macOS 14 ou plus récent | `MDesk-Libre-<version>.dmg` |
-| PC, Windows | Pas encore disponible |
+| PC, Windows 10 ou 11 en 64 bits | `MDesk-Libre-<version>-setup.exe` |
 
 Signataire attendu : **Christophe KADRI (KR38QV84RP)**. Si votre ordinateur vous met en garde contre MDesk, ne passez pas outre. Ensuite, MDesk se met à jour tout seul, et refuse une mise à jour qui n'est pas signée.
 
@@ -59,7 +59,7 @@ MDesk utilise des logiciels libres, qui gardent leur propre licence : la liste e
 
 # MDesk in English
 
-Help someone you know remotely, or get help. Free, for Mac; Windows will follow.
+Help someone you know remotely, or get help. Free, for Mac and PC.
 
 This repository only holds the downloadable releases.
 
@@ -94,7 +94,7 @@ In MDesk: “Help someone”, then “Set up my server”. Nothing changes on th
 | Computer | File |
 |---|---|
 | Mac, macOS 14 or later | `MDesk-Libre-<version>.dmg` |
-| PC, Windows | Not available yet |
+| PC, 64-bit Windows 10 or 11 | `MDesk-Libre-<version>-setup.exe` |
 
 Expected signer: **Christophe KADRI (KR38QV84RP)**. If your computer warns you about MDesk, do not override the warning. After that, MDesk updates itself, and refuses an update that is not signed.
 
